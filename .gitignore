@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+*.venv
+venv/
+
+# Training artefacts
+checkpoints/
+runs/
+results/
+predictions/
+*.pth
+*.ckpt
+
+# Data
+data/
+dataset/
+Dataset_BUSI*/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
